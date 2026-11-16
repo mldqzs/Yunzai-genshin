@@ -1,5 +1,21 @@
 ### Yunzai Genshin Plugin
 
+> 本仓库为 [TimeRainStarSky/Yunzai-genshin](https://github.com/TimeRainStarSky/Yunzai-genshin) 的个人维护 Fork，用于搭配 [mldqzs/miao-plugin](https://github.com/mldqzs/miao-plugin) 使用（多来源星铁攻略等）。
+
+#### 安装
+
+插件目录**必须**为 `plugins/genshin`。Yunzai 本体与其他插件按此固定路径引用本插件，目录名不对时会跳过加载并在日志中提示。
+
+```bash
+git clone --depth=1 https://github.com/mldqzs/Yunzai-genshin plugins/genshin
+```
+
+已有 `plugins/genshin` 的，直接切换更新源即可：
+
+```bash
+git -C plugins/genshin remote set-url origin https://github.com/mldqzs/Yunzai-genshin
+```
+
 | 米游社查询指令 | 说明|
 | :---------------- | --------------- |
 |#角色|米游社角色数据查询|
@@ -11,7 +27,9 @@
 |#深渊|米游社深渊查询|
 |#深渊十二层|米游社深渊层数查询|
 |#刻晴突破，#刻晴素材|米游社友人A的角色突破素材图|
-|#刻晴攻略|米游社西风攻略|
+|#刻晴攻略，#刻晴攻略[1-7]|米游社原神攻略，不带序号合并全部来源|
+|#星铁黄泉攻略，#星铁黄泉攻略[1-5]|米游社星铁攻略，不带序号合并全部来源|
+|#攻略帮助|攻略来源说明及默认来源设置|
 |#练度统计，#五星列表，#天赋列表|米游社角色详情列表|
 |#体力|原神体力查询|
 |#原石、#原石七月|查询米游社原石札记|
